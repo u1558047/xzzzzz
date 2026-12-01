@@ -1,0 +1,12 @@
+{
+  "name": "creative-culture-department",
+  "version": "1.0.0",
+  "private": true,
+  "description": "文創系系網與歷屆學生榮譽牆",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

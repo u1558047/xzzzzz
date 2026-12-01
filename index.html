@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="把文化變成靈感，讓創意回到生活。探索文創系學生作品與榮譽牆。">
+  <title>創意文化設計系｜把文化，做成新的日常</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="創意文化設計系首頁"><span class="brand-mark">文</span><span>CREATIVE CULTURE<br><b>創意文化設計系</b></span></a>
+    <button class="menu-toggle" aria-label="開啟選單" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="主要導覽"><a href="#about">認識文創</a><a href="#works">榮譽牆</a><a href="#life">系上日常</a><a href="#contact">聯絡我們</a></nav>
+    <a class="nav-cta" href="#works">探索作品 <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> CULTURE IN MOTION · EST. 2008</p>
+        <h1>把文化，<br><span>做成新的日常。</span></h1>
+        <p class="hero-desc">從一個地方、一段記憶開始。用設計重新閱讀文化，讓創意走進生活的每個角落。</p>
+        <div class="hero-actions"><a class="button button-dark" href="#works">看見學生作品 <span>↘</span></a><a class="text-link" href="#about">認識我們 <span>→</span></a></div>
+        <div class="hero-note"><span class="note-line"></span><span>觀察地方 · 轉譯文化 · 創造未來</span></div>
+      </div>
+      <div class="hero-art" aria-label="以台灣街景為靈感的創意拼貼"><div class="art-sun"></div><div class="art-label">地方採集<br>FIELD NOTES / 2025</div><div class="art-shape shape-one"></div><div class="art-shape shape-two"></div><div class="art-shape shape-three"></div><div class="art-building building-one"><i></i><i></i><i></i></div><div class="art-building building-two"><i></i><i></i><i></i></div><div class="art-window"></div><div class="art-stairs"></div><div class="art-sticker">生活<br>美學<br><b>＋</b></div><span class="art-caption">TAIWAN, 23° 58' N</span><span class="art-index">01 — 05</span></div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>探索創意的更多可能</span></div>
+    </section>
+
+    <section class="intro section-pad" id="about"><div class="section-kicker">01 / ABOUT US</div><div class="intro-content"><h2>文化不是答案，<br><em>是每一次創作的起點。</em></h2><div class="intro-aside"><p>我們相信，創意來自對生活的敏銳觀察。在這裡，學生走進地方、理解脈絡，再以設計、策展與敘事，讓文化長出新的樣子。</p><a class="arrow-link" href="#life">認識文創系 <span>↗</span></a></div></div><div class="stats"><div><strong>15<span>+</span></strong><small>年深耕創意教育</small></div><div><strong>320<span>+</span></strong><small>位創意系友</small></div><div><strong>86</strong><small>件公開展出作品</small></div><div class="stats-note">讓好奇心成為方法<br>讓創作成為日常</div></div></section>
+
+    <section class="honors section-pad" id="works"><div class="honors-top"><div><div class="section-kicker">02 / STUDENT ARCHIVE</div><h2>榮譽牆<span class="title-dot">.</span></h2><p class="section-lead">每一件作品，都是一次對世界的提問。</p></div><div class="honors-side">COLLECTED STORIES<br>2012 — 2025</div></div>
+      <div class="filter-bar"><label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="搜尋作品、作者或關鍵字" aria-label="搜尋作品、作者或關鍵字"><kbd>⌘ K</kbd></label><div class="filters"><label class="select-wrap"><span class="sr-only">依類別篩選</span><select id="category-filter"><option value="all">所有類別</option><option>品牌設計</option><option>地方創生</option><option>視覺藝術</option><option>策展企劃</option><option>文化研究</option></select></label><label class="select-wrap"><span class="sr-only">依年度篩選</span><select id="year-filter"><option value="all">所有年度</option></select></label></div></div>
+      <div class="result-line"><span id="result-count">精選作品 <b>00</b></span><span>依作品年份排列 <span class="sort-arrow">↓</span></span></div>
+      <div class="work-grid" id="work-grid" aria-live="polite"></div>
+      <p class="no-results" id="no-results" hidden>找不到符合的作品，試試其他關鍵字或篩選條件。</p>
+      <div class="archive-footer"><span>THE NEXT STORY IS YOURS.</span><a href="#contact">提交系友作品 <span>↗</span></a></div>
+    </section>
+
+    <section class="life section-pad" id="life"><div class="section-kicker">03 / LIFE AT CC</div><div class="life-grid"><h2>在教室之外，<br><em>創意正在發生。</em></h2><p>地方走讀、田野採集、跨域共創——真實的現場，就是最好的教室。</p><a class="arrow-link" href="#contact">看看系上日常 <span>↗</span></a><div class="life-photo"><div class="photo-sky"></div><div class="photo-hill hill-a"></div><div class="photo-hill hill-b"></div><div class="photo-sun"></div><span>FIELD TRIP / 花蓮・豐田聚落</span></div><div class="life-stamp">GO<br>OUT<br><b>↗</b></div></div></section>
+
+    <section class="contact section-pad" id="contact"><div><div class="section-kicker">04 / SAY HELLO</div><h2>下一個故事，<br><em>一起開始。</em></h2></div><div class="contact-right"><p>對文創系有興趣，或想與我們分享你的作品？我們期待聽見你的故事。</p><a class="button button-light" href="mailto:hello@creativeculture.edu.tw">與我們聊聊 <span>↗</span></a><span class="contact-email">hello@creativeculture.edu.tw</span></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="#top"><span class="brand-mark">文</span><span>CREATIVE CULTURE<br><b>創意文化設計系</b></span></a><span>把文化，做成新的日常。</span><span>© 2025 CREATIVE CULTURE DEPARTMENT</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <dialog id="work-dialog" class="work-dialog"><button class="dialog-close" aria-label="關閉作品介紹">×</button><div id="dialog-content"></div></dialog>
+</body>
+</html>
